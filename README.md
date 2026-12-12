@@ -1,5 +1,6 @@
 # PingPulse
 
+![PingPulse dashboard](dashboard.png)
 A small uptime monitor. Add a URL, and PingPulse checks it on a schedule, stores response times in a database, shows a live dashboard, and sends an alert (Telegram or webhook) when the site goes down or recovers.
 
 Built with **Python, Flask, SQLite and vanilla JavaScript**. Ready to deploy with Docker on AWS EC2.
